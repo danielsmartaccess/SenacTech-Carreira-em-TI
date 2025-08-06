@@ -1,0 +1,649 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tecnologia da Informação, Possibilidades e Planejamento de Carreira - Senac Tech</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Progress Bar -->
+    <div class="progress-container">
+        <div class="progress-bar" id="progressBar"></div>
+    </div>
+
+    <!-- Main Container -->
+    <div class="presentation-container">
+        
+        <!-- Welcome Slide -->
+        <section class="slide active" id="slide-welcome">
+            <div class="slide-content welcome-content">
+                <div class="welcome-header">
+                    <div class="logo-section">
+                        <div class="senac-official-logo">
+                            <img src="https://api.senacrs.com.br/bff/site-senac/v1/file/31e4dabcbf15e6a7b2d01e196e4daebefbdebd.png" alt="Logo Senac" class="senac-logo-img">
+                            <span class="tech-logo-extension">Tech</span>
+                        </div>
+                        <p class="tagline">Educação Profissional Mudando Vidas</p>
+                    </div>
+                </div>
+                <div class="welcome-main">
+                    <h1 class="main-title">TECNOLOGIA DA INFORMAÇÃO</h1>
+                    <h2 class="sub-title">Possibilidades e Planejamento de Carreira</h2>
+                    <p class="duration-tag">Uma jornada de 40 minutos para transformar sua carreira</p>
+                    <button class="btn btn--primary btn--lg" id="startBtn">Iniciar Apresentação</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 1: Introduction and Objectives -->
+        <section class="slide" id="slide-1">
+            <div class="slide-content">
+                <h1 class="slide-title">Objetivos da Nossa Palestra</h1>
+                <div class="objectives-grid">
+                    <div class="objective-card" data-animate="1">
+                        <div class="objective-icon">🎯</div>
+                        <h3>Autoconhecimento</h3>
+                        <p>Estimular a valorização das competências técnicas e comportamentais no setor de TI</p>
+                    </div>
+                    <div class="objective-card" data-animate="2">
+                        <div class="objective-icon">🚀</div>
+                        <h3>Posicionamento</h3>
+                        <p>Apresentar estratégias de posicionamento profissional na área de tecnologia</p>
+                    </div>
+                    <div class="objective-card" data-animate="3">
+                        <div class="objective-icon">🛤️</div>
+                        <h3>Múltiplos Caminhos</h3>
+                        <p>Ampliar a visão sobre trilhas formativas e possibilidades de carreira</p>
+                    </div>
+                    <div class="objective-card" data-animate="4">
+                        <div class="objective-icon">📋</div>
+                        <h3>Planejamento</h3>
+                        <p>Orientar a estruturação de um plano de carreira inicial em TI</p>
+                    </div>
+                </div>
+                <div class="duration-info">
+                    <span class="duration-badge">⏱️ 40 minutos de conteúdo transformador</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 2: Self-Knowledge -->
+        <section class="slide" id="slide-2">
+            <div class="slide-content">
+                <h1 class="slide-title">Quem Sou Eu na TI?</h1>
+                <div class="self-knowledge-content">
+                    <div class="knowledge-intro">
+                        <div class="stat-highlight">
+                            <span class="big-number">15%</span>
+                            <p>das pessoas têm autoconhecimento</p>
+                            <small>Pesquisa com 5 mil participantes</small>
+                        </div>
+                        <div class="knowledge-benefits">
+                            <h3>Benefícios do Autoconhecimento:</h3>
+                            <ul class="benefits-list">
+                                <li>✅ Clareza sobre objetivos profissionais</li>
+                                <li>✅ Assertividade na tomada de decisões</li>
+                                <li>✅ Aproveitamento das habilidades naturais</li>
+                                <li>✅ Identificação de lacunas para desenvolvimento</li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <div class="quiz-container">
+                        <h3>Mini Quiz: Descubra seu Perfil em TI</h3>
+                        <div class="quiz-question active" data-question="1">
+                            <h4>1. O que mais te motiva em tecnologia?</h4>
+                            <div class="quiz-options">
+                                <button class="quiz-option" data-answer="creative">Criar soluções inovadoras</button>
+                                <button class="quiz-option" data-answer="analytical">Analisar dados e padrões</button>
+                                <button class="quiz-option" data-answer="security">Proteger sistemas e dados</button>
+                                <button class="quiz-option" data-answer="leadership">Liderar equipes técnicas</button>
+                            </div>
+                        </div>
+                        
+                        <div class="quiz-question" data-question="2">
+                            <h4>2. Qual ambiente de trabalho prefere?</h4>
+                            <div class="quiz-options">
+                                <button class="quiz-option" data-answer="creative">Startups dinâmicas</button>
+                                <button class="quiz-option" data-answer="analytical">Empresas com big data</button>
+                                <button class="quiz-option" data-answer="security">Instituições financeiras</button>
+                                <button class="quiz-option" data-answer="leadership">Consultorias estratégicas</button>
+                            </div>
+                        </div>
+                        
+                        <div class="quiz-question" data-question="3">
+                            <h4>3. Sua habilidade mais forte é:</h4>
+                            <div class="quiz-options">
+                                <button class="quiz-option" data-answer="creative">Pensamento criativo</button>
+                                <button class="quiz-option" data-answer="analytical">Raciocínio lógico</button>
+                                <button class="quiz-option" data-answer="security">Atenção aos detalhes</button>
+                                <button class="quiz-option" data-answer="leadership">Comunicação</button>
+                            </div>
+                        </div>
+                        
+                        <div class="quiz-result hidden" id="quizResult">
+                            <h4>Seu Perfil Sugerido:</h4>
+                            <div class="result-content">
+                                <div class="result-icon"></div>
+                                <div class="result-text">
+                                    <h5 class="result-title"></h5>
+                                    <p class="result-description"></p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 3: IT Market Numbers -->
+        <section class="slide" id="slide-3">
+            <div class="slide-content">
+                <h1 class="slide-title">Mercado de TI em Números</h1>
+                <div class="market-stats">
+                    <div class="stats-grid">
+                        <div class="stat-card big-stat" data-animate="1">
+                            <div class="stat-number">797 mil</div>
+                            <div class="stat-label">vagas até 2025</div>
+                        </div>
+                        <div class="stat-card" data-animate="2">
+                            <div class="stat-number">9,5%</div>
+                            <div class="stat-label">crescimento no Brasil</div>
+                        </div>
+                        <div class="stat-card" data-animate="3">
+                            <div class="stat-number">10º</div>
+                            <div class="stat-label">posição mundial</div>
+                        </div>
+                        <div class="stat-card" data-animate="4">
+                            <div class="stat-number">34,7%</div>
+                            <div class="stat-label">investimentos LATAM</div>
+                        </div>
+                    </div>
+                    
+                    <div class="charts-section">
+                        <div class="chart-container">
+                            <h3>Faixas Salariais por Área</h3>
+                            <img src="https://ppl-ai-code-interpreter-files.s3.amazonaws.com/web/direct-files/9ba24e7a851ce4522bb54e4663416231/54e4099d-eb73-43c5-a8d3-976f8f942eea/1077387c.png" alt="Gráfico de salários por área de TI" class="chart-image">
+                        </div>
+                        <div class="chart-container">
+                            <h3>Brasil Lidera Investimentos na LATAM</h3>
+                            <img src="https://ppl-ai-code-interpreter-files.s3.amazonaws.com/web/direct-files/9ba24e7a851ce4522bb54e4663416231/d8504760-ea50-474d-830c-9c2d310245f6/6571ee2a.png" alt="Gráfico de investimentos em TI na América Latina" class="chart-image">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 4: Multiple IT Paths -->
+        <section class="slide" id="slide-4">
+            <div class="slide-content">
+                <h1 class="slide-title">Múltiplos Caminhos na TI</h1>
+                <div class="paths-intro">
+                    <p class="intro-text">A TI não é apenas "programação". Explore as diversas possibilidades:</p>
+                </div>
+                <div class="paths-grid">
+                    <div class="path-card" data-path="security">
+                        <div class="path-icon">🛡️</div>
+                        <h3>Segurança da Informação</h3>
+                        <p class="path-preview">Proteção contra ameaças digitais</p>
+                        <div class="path-details hidden">
+                            <p><strong>Salário:</strong> R$ 6.000 a R$ 23.000</p>
+                            <p><strong>Demanda:</strong> Área mais procurada em 2025</p>
+                            <p><strong>Atividades:</strong> Análise de vulnerabilidades, implementação de protocolos de segurança</p>
+                        </div>
+                    </div>
+                    
+                    <div class="path-card" data-path="ai">
+                        <div class="path-icon">🤖</div>
+                        <h3>Inteligência Artificial</h3>
+                        <p class="path-preview">Machine Learning e Deep Learning</p>
+                        <div class="path-details hidden">
+                            <p><strong>Mercado:</strong> 90% das grandes empresas já usam IA</p>
+                            <p><strong>Áreas:</strong> Processamento de linguagem natural, visão computacional</p>
+                            <p><strong>Futuro:</strong> Tecnologia em expansão exponencial</p>
+                        </div>
+                    </div>
+                    
+                    <div class="path-card" data-path="data">
+                        <div class="path-icon">📊</div>
+                        <h3>Ciência de Dados</h3>
+                        <p class="path-preview">Análise e interpretação de dados</p>
+                        <div class="path-details hidden">
+                            <p><strong>Salário inicial:</strong> R$ 4.000 a R$ 5.000</p>
+                            <p><strong>Salário intermediário:</strong> R$ 9.000</p>
+                            <p><strong>Perspectiva:</strong> 463 exabytes de dados previstos para 2025</p>
+                        </div>
+                    </div>
+                    
+                    <div class="path-card" data-path="development">
+                        <div class="path-icon">💻</div>
+                        <h3>Desenvolvimento</h3>
+                        <p class="path-preview">Criação de aplicações e sistemas</p>
+                        <div class="path-details hidden">
+                            <p><strong>Especialidades:</strong> Front-end, Back-end, Mobile, Jogos</p>
+                            <p><strong>Linguagens:</strong> Java, Python, JavaScript, C#</p>
+                            <p><strong>Crescimento:</strong> Demanda constante em todos os setores</p>
+                        </div>
+                    </div>
+                    
+                    <div class="path-card" data-path="cloud">
+                        <div class="path-icon">☁️</div>
+                        <h3>Cloud Computing</h3>
+                        <p class="path-preview">Infraestrutura e serviços na nuvem</p>
+                        <div class="path-details hidden">
+                            <p><strong>Crescimento:</strong> 28% dos provedores ajustando para IA</p>
+                            <p><strong>Plataformas:</strong> AWS, Azure, Google Cloud</p>
+                            <p><strong>Futuro:</strong> Base para transformação digital</p>
+                        </div>
+                    </div>
+                    
+                    <div class="path-card" data-path="bi">
+                        <div class="path-icon">📈</div>
+                        <h3>Business Intelligence</h3>
+                        <p class="path-preview">Inteligência de negócios</p>
+                        <div class="path-details hidden">
+                            <p><strong>Função:</strong> Transformar dados em insights estratégicos</p>
+                            <p><strong>Ferramentas:</strong> Power BI, Tableau, QlikView</p>
+                            <p><strong>Mercado:</strong> Área em constante expansão</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 5: Professional Positioning -->
+        <section class="slide" id="slide-5">
+            <div class="slide-content">
+                <h1 class="slide-title">Posicionamento Profissional na Tecnologia</h1>
+                <div class="positioning-content">
+                    <div class="positioning-grid">
+                        <div class="positioning-section">
+                            <h3>🎯 Elementos-Chave</h3>
+                            <ul class="positioning-list">
+                                <li>Conhecer as necessidades do negócio</li>
+                                <li>Alinhar atividades de TI com objetivos da empresa</li>
+                                <li>Demonstrar valor e impacto do trabalho</li>
+                                <li>Manter-se atualizado com tecnologias</li>
+                                <li>Desenvolver habilidades interpessoais</li>
+                                <li>Construir rede de contatos (networking)</li>
+                                <li>Postura ética e profissional</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="positioning-section">
+                            <h3>🚀 Habilidades Essenciais</h3>
+                            <div class="skills-grid">
+                                <div class="skill-card">
+                                    <span class="skill-icon">💬</span>
+                                    <span>Comunicação eficaz</span>
+                                </div>
+                                <div class="skill-card">
+                                    <span class="skill-icon">🤝</span>
+                                    <span>Trabalho em equipe</span>
+                                </div>
+                                <div class="skill-card">
+                                    <span class="skill-icon">🔄</span>
+                                    <span>Adaptabilidade</span>
+                                </div>
+                                <div class="skill-card">
+                                    <span class="skill-icon">💡</span>
+                                    <span>Criatividade</span>
+                                </div>
+                                <div class="skill-card">
+                                    <span class="skill-icon">⏰</span>
+                                    <span>Gestão de tempo</span>
+                                </div>
+                                <div class="skill-card">
+                                    <span class="skill-icon">❤️</span>
+                                    <span>Empatia</span>
+                                </div>
+                                <div class="skill-card">
+                                    <span class="skill-icon">👑</span>
+                                    <span>Liderança</span>
+                                </div>
+                                <div class="skill-card">
+                                    <span class="skill-icon">💪</span>
+                                    <span>Resiliência</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="positioning-highlight">
+                        <div class="highlight-card">
+                            <h4>💼 Dica de Ouro</h4>
+                            <p>O profissional de TI de sucesso não apenas domina a tecnologia, mas entende como ela pode transformar negócios e impactar positivamente as pessoas.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 6: Career Planning -->
+        <section class="slide" id="slide-6">
+            <div class="slide-content">
+                <h1 class="slide-title">Planejamento de Carreira em TI</h1>
+                <div class="planning-content">
+                    <div class="timeline-section">
+                        <h3>Etapas do Planejamento</h3>
+                        <div class="timeline">
+                            <div class="timeline-item" data-step="1">
+                                <div class="timeline-marker">1</div>
+                                <div class="timeline-content">
+                                    <h4>Autoavaliação</h4>
+                                    <p>Identificar habilidades, interesses e objetivos profissionais</p>
+                                </div>
+                            </div>
+                            <div class="timeline-item" data-step="2">
+                                <div class="timeline-marker">2</div>
+                                <div class="timeline-content">
+                                    <h4>Definição de Metas</h4>
+                                    <p>Estabelecer objetivos claros e realistas considerando o mercado</p>
+                                </div>
+                            </div>
+                            <div class="timeline-item" data-step="3">
+                                <div class="timeline-marker">3</div>
+                                <div class="timeline-content">
+                                    <h4>Cronograma</h4>
+                                    <p>Dividir metas maiores em etapas menores com prazos alcançáveis</p>
+                                </div>
+                            </div>
+                            <div class="timeline-item" data-step="4">
+                                <div class="timeline-marker">4</div>
+                                <div class="timeline-content">
+                                    <h4>Desenvolvimento</h4>
+                                    <p>Participar em cursos, treinamentos e certificações</p>
+                                </div>
+                            </div>
+                            <div class="timeline-item" data-step="5">
+                                <div class="timeline-marker">5</div>
+                                <div class="timeline-content">
+                                    <h4>Networking</h4>
+                                    <p>Construir rede de contatos sólida no mercado de TI</p>
+                                </div>
+                            </div>
+                            <div class="timeline-item" data-step="6">
+                                <div class="timeline-marker">6</div>
+                                <div class="timeline-content">
+                                    <h4>Avaliação</h4>
+                                    <p>Analisar progresso e fazer ajustes necessários</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="career-types">
+                        <h3>Tipos de Planos de Carreira</h3>
+                        <div class="career-types-grid">
+                            <div class="career-type-card" data-type="y">
+                                <div class="career-icon">🎯</div>
+                                <h4>Plano em Y</h4>
+                                <p>Duas vias: técnica (especialista) ou gerencial (liderança)</p>
+                            </div>
+                            <div class="career-type-card" data-type="w">
+                                <div class="career-icon">🔄</div>
+                                <h4>Plano em W</h4>
+                                <p>Múltiplas especializações com transições entre áreas</p>
+                            </div>
+                            <div class="career-type-card" data-type="network">
+                                <div class="career-icon">🕸️</div>
+                                <h4>Plano em Rede</h4>
+                                <p>Desenvolvimento horizontal com colaborações interdisciplinares</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 7: Senac Tech -->
+        <section class="slide" id="slide-7">
+            <div class="slide-content">
+                <h1 class="slide-title">Senac Tech - Nossos Diferenciais</h1>
+                <div class="senac-content">
+                    <div class="senac-intro">
+                        <div class="senac-logo-section">
+                            <div class="senac-official-logo">
+                                <img src="https://api.senacrs.com.br/bff/site-senac/v1/file/31e4dabcbf15e6a7b2d01e196e4daebefbdebd.png" alt="Logo Senac" class="senac-logo-img">
+                                <span class="tech-logo-extension">Tech</span>
+                            </div>
+                            <p class="senac-location">📍 Venâncio Aires, 93 - Cidade Baixa - Porto Alegre/RS</p>
+                            <p class="senac-mission">"Centro de tecnologia voltado para o conhecimento, formando mais de mil alunos por ano"</p>
+                        </div>
+                    </div>
+                    
+                    <div class="differentials-grid">
+                        <div class="differential-card">
+                            <div class="differential-icon">🎯</div>
+                            <h4>Metodologia Ativa</h4>
+                            <p>Teoria e prática desde o primeiro semestre</p>
+                        </div>
+                        <div class="differential-card">
+                            <div class="differential-icon">👨‍🏫</div>
+                            <h4>Professores Certificados</h4>
+                            <p>Docentes qualificados com certificação CCNA Cisco</p>
+                        </div>
+                        <div class="differential-card">
+                            <div class="differential-icon">🏆</div>
+                            <h4>Prêmios de Qualidade</h4>
+                            <p>Prêmio Nacional da Qualidade e Ibero-Americano</p>
+                        </div>
+                        <div class="differential-card">
+                            <div class="differential-icon">🤝</div>
+                            <h4>Parcerias Empresariais</h4>
+                            <p>Networking, estágios e eventos como Tech Week</p>
+                        </div>
+                        <div class="differential-card">
+                            <div class="differential-icon">📚</div>
+                            <h4>Tradição e Experiência</h4>
+                            <p>Fundado em 1989, mais de 35 anos formando profissionais</p>
+                        </div>
+                        <div class="differential-card">
+                            <div class="differential-icon">⚡</div>
+                            <h4>Flexibilidade</h4>
+                            <p>Cursos presenciais e EAD, horário integral</p>
+                        </div>
+                    </div>
+                    
+                    <div class="courses-section">
+                        <h3>Nossos Cursos</h3>
+                        <div class="courses-grid">
+                            <div class="course-card">
+                                <h4>Técnico em Desenvolvimento de Sistemas</h4>
+                                <p><strong>Modalidade:</strong> Presencial</p>
+                                <p><strong>Foco:</strong> Programação, banco de dados e desenvolvimento web</p>
+                                <p><strong>Certificações:</strong> Reconhecimento profissional durante o curso</p>
+                            </div>
+                            <div class="course-card">
+                                <h4>Técnico em Administração</h4>
+                                <p><strong>Modalidade:</strong> EAD</p>
+                                <p><strong>Áreas:</strong> Gestão empresarial e processos administrativos</p>
+                                <p><strong>Flexibilidade:</strong> Estude no seu ritmo</p>
+                            </div>
+                            <div class="course-card">
+                                <h4>Cursos Livres em Tecnologia</h4>
+                                <p><strong>Opções:</strong> Business Intelligence, Design Gráfico, Excel</p>
+                                <p><strong>Diferenciais:</strong> Docentes certificados e laboratórios modernos</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 8: Next Steps -->
+        <section class="slide" id="slide-8">
+            <div class="slide-content">
+                <h1 class="slide-title">Próximos Passos</h1>
+                <div class="next-steps-content">
+                    <div class="steps-grid">
+                        <div class="step-card">
+                            <div class="step-number">1</div>
+                            <h3>Reflita sobre seu Perfil</h3>
+                            <p>Use o que aprendeu hoje para fazer uma autoavaliação sincera sobre seus interesses e habilidades em TI</p>
+                        </div>
+                        <div class="step-card">
+                            <div class="step-number">2</div>
+                            <h3>Explore as Áreas</h3>
+                            <p>Pesquise mais sobre as áreas que despertaram seu interesse durante a apresentação</p>
+                        </div>
+                        <div class="step-card">
+                            <div class="step-number">3</div>
+                            <h3>Conheça nossos Cursos</h3>
+                            <p>Descubra como o Senac Tech pode acelerar sua entrada no mercado de TI</p>
+                        </div>
+                        <div class="step-card">
+                            <div class="step-number">4</div>
+                            <h3>Comece sua Jornada</h3>
+                            <p>Inscreva-se em um de nossos cursos e transforme seu futuro profissional</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-section">
+                        <div class="contact-info">
+                            <h3>Entre em Contato</h3>
+                            <div class="contact-details">
+                                <p>� <strong>Telefone:</strong> (51) 3288-7750</p>
+                                <p>📱 <strong>WhatsApp Cursos:</strong> (51) 98933-6194</p>
+                                <p>📱 <strong>WhatsApp Financeiro:</strong> (51) 99463-2885</p>
+                                <p>📍 <strong>Endereço:</strong> Venâncio Aires, 93 - Cidade Baixa - Porto Alegre/RS</p>
+                                <p>🕐 <strong>Horário:</strong> Segunda à sexta, 8h30 às 20h</p>
+                                <p>🌐 <strong>Site:</strong> www.senacrs.com.br</p>
+                            </div>
+                        </div>
+                        
+                        <div class="qr-section">
+                            <div class="qr-placeholder">
+                                <div class="qr-code">📱</div>
+                                <p>Escaneie para mais informações</p>
+                                <small>@senactech</small>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="final-cta">
+                        <h2>Sua carreira em TI começa aqui!</h2>
+                        <p>Não perca tempo. O mercado está aquecido e as oportunidades estão esperando por você.</p>
+                        <button class="btn btn--primary btn--lg" id="finalCTA">Quero me inscrever agora</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 9: Call to Action - Senac Tech -->
+        <section class="slide" id="slide-9">
+            <div class="slide-content">
+                <div class="cta-content">
+                    <div class="cta-header">
+                        <h1 class="cta-title">🚀 TRANSFORME SEU FUTURO NO</h1>
+                        <h2 class="senac-brand">SENAC <span class="tech-highlight-large">Tech</span></h2>
+                        <p class="cta-subtitle">Sua porta de entrada para o mercado de TI mais aquecido do Brasil!</p>
+                    </div>
+                    
+                    <div class="cta-main-content">
+                        <div class="value-propositions">
+                            <div class="value-prop">
+                                <div class="value-icon">🏆</div>
+                                <div class="value-text">
+                                    <h3>35+ Anos de Tradição</h3>
+                                    <p>Prêmio Nacional da Qualidade - A primeira instituição de ensino do Brasil a receber esta distinção</p>
+                                </div>
+                            </div>
+                            
+                            <div class="value-prop">
+                                <div class="value-icon">📈</div>
+                                <div class="value-text">
+                                    <h3>+1.000 Alunos/Ano</h3>
+                                    <p>Formamos profissionais qualificados que estão transformando o mercado de tecnologia</p>
+                                </div>
+                            </div>
+                            
+                            <div class="value-prop">
+                                <div class="value-icon">💼</div>
+                                <div class="value-text">
+                                    <h3>Inserção no Mercado</h3>
+                                    <p>Parcerias com empresas líderes + Tech Week + Networking + Estágios garantidos</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="cta-urgency">
+                            <div class="urgency-box">
+                                <h3>⚡ MATRÍCULAS ABERTAS AGORA!</h3>
+                                <p>Não perca as vagas limitadas para os próximos cursos</p>
+                                <div class="course-highlights">
+                                    <span class="course-tag">✅ Técnico em Desenvolvimento</span>
+                                    <span class="course-tag">✅ Cursos Livres Tech</span>
+                                    <span class="course-tag">✅ Business Intelligence</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="cta-footer">
+                        <div class="contact-cta">
+                            <div class="contact-left">
+                                <h3>📞 FALE CONOSCO AGORA:</h3>
+                                <div class="contact-options">
+                                    <a href="tel:5133287750" class="contact-btn phone-btn">
+                                        <span>📞</span> (51) 3288-7750
+                                    </a>
+                                    <a href="https://wa.me/5551989336194" class="contact-btn whats-btn" target="_blank" rel="noopener">
+                                        <span>💬</span> WhatsApp Cursos
+                                    </a>
+                                </div>
+                                <p class="address">📍 Venâncio Aires, 93 - Cidade Baixa - Porto Alegre/RS</p>
+                            </div>
+                            
+                            <div class="qr-cta-section">
+                                <div class="qr-container">
+                                    <div class="qr-code-real">
+                                        <!-- QR Code para Instagram @senactech -->
+                                        <img src="https://api.qrserver.com/v1/create-qr-code/?size=120x120&data=https://www.instagram.com/senactech/" alt="QR Code @senactech" class="qr-image"/>
+                                    </div>
+                                    <div class="qr-info">
+                                        <p><strong>📱 Siga-nos no Instagram</strong></p>
+                                        <p>@senactech</p>
+                                        <small>Novidades, eventos e vagas!</small>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="final-cta-action">
+                            <button class="btn btn--cta-primary btn--xl" id="finalCTAMain">
+                                🎯 QUERO GARANTIR MINHA VAGA AGORA!
+                            </button>
+                            <p class="cta-disclaimer">👆 Clique e fale direto conosco via WhatsApp</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Slide Menu -->
+    <div class="slide-menu" id="slideMenu">
+        <button class="menu-toggle" id="menuToggle">☰</button>
+        <div class="menu-content hidden" id="menuContent">
+            <div class="menu-header">
+                <span class="menu-title">Navegação</span>
+                <small class="menu-subtitle">Use ← → ou clique nos itens</small>
+            </div>
+            <div class="menu-item" data-slide="welcome">Início</div>
+            <div class="menu-item" data-slide="slide-1">Objetivos</div>
+            <div class="menu-item" data-slide="slide-2">Autoconhecimento</div>
+            <div class="menu-item" data-slide="slide-3">Mercado</div>
+            <div class="menu-item" data-slide="slide-4">Caminhos</div>
+            <div class="menu-item" data-slide="slide-5">Posicionamento</div>
+            <div class="menu-item" data-slide="slide-6">Planejamento</div>
+            <div class="menu-item" data-slide="slide-7">Senac Tech</div>
+            <div class="menu-item" data-slide="slide-8">Próximos Passos</div>
+            <div class="menu-item" data-slide="slide-9">Inscreva-se</div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

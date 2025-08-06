@@ -1,0 +1,293 @@
+{
+  "senac_tech": {
+    "about": {
+      "nome": "Senac Tech",
+      "localizacao": "Porto Alegre, RS",
+      "endereco": "Cidade Baixa - Porto Alegre/RS",
+      "descricao": "Educação Profissional Mudando Vidas - Tecnologia, Gestão e Design",
+      "missao": "Desenvolver para o futuro com foco em conexões com organizações de tecnologia"
+    },
+    "diferenciais": [
+      "Metodologia ativa - Teoria e prática desde o primeiro semestre",
+      "Professores especialistas - Corpo docente altamente qualificado e atuante no mercado",
+      "Laboratórios modernos - Infraestrutura equipada com tecnologia de ponta",
+      "Parcerias com empresas - Oportunidades de networking, estágios e desafios do mercado",
+      "Certificações intermediárias - Obtenha reconhecimento profissional ainda durante o curso",
+      "Flexibilidade - Disciplinas presenciais e online",
+      "Aulas práticas com softwares de alta tecnologia",
+      "Aprendizado baseado em projetos reais",
+      "Inglês técnico voltado à área de TI"
+    ],
+    "cursos": [
+      {
+        "nome": "Técnico em Desenvolvimento de Sistemas",
+        "carga_horaria": "1.216 horas",
+        "idade_minima": "15 anos",
+        "pre_requisito": "Cursando 2º ano do Ensino Médio"
+      },
+      {
+        "nome": "Superior de Tecnologia em Análise e Desenvolvimento de Sistemas",
+        "linguagens": [
+          "Java",
+          "C#",
+          "PHP",
+          "MySQL",
+          "Python"
+        ],
+        "oportunidades": "Estágios e parcerias"
+      },
+      {
+        "nome": "Superior de Tecnologia em Inteligência Artificial e Ciência de Dados",
+        "areas": [
+          "Machine Learning",
+          "Big Data",
+          "Deep Learning",
+          "Processamento de Linguagem Natural",
+          "Visão Computacional"
+        ],
+        "mercado": "797 mil profissionais necessários até 2025 segundo Brasscom"
+      },
+      {
+        "nome": "Formação Excel",
+        "carga_horaria": "84 horas",
+        "foco": "Dashboards e análise estratégica"
+      },
+      {
+        "nome": "Design Gráfico",
+        "carga_horaria": "264 horas",
+        "ferramentas": [
+          "CorelDRAW",
+          "Illustrator",
+          "Photoshop",
+          "InDesign"
+        ]
+      },
+      {
+        "nome": "Informática Profissional - Office e Mobile",
+        "carga_horaria": "120 horas",
+        "conteudo": [
+          "Windows Profissional",
+          "Word",
+          "Excel",
+          "PowerPoint",
+          "Internet e Redes Sociais"
+        ]
+      }
+    ],
+    "programa_rsti": {
+      "nome": "Programa RSTI",
+      "objetivo": "Capacitar pessoas para atuarem no mercado de TI do Rio Grande do Sul",
+      "trilhas": [
+        {
+          "nome": "Desenvolvimento Front-end",
+          "tecnologias": [
+            "HTML 5",
+            "CSS 3",
+            "JavaScript"
+          ],
+          "perfis": [
+            "Web Designer",
+            "Desenvolvedor Front-end",
+            "UI/UX Designer",
+            "Testador de Software"
+          ]
+        },
+        {
+          "nome": "Desenvolvimento Back-end Java",
+          "tecnologias": [
+            "Banco de dados",
+            "SQL",
+            "HTML 5",
+            "CSS 3",
+            "Java"
+          ],
+          "perfis": [
+            "Desenvolvedor Back-end",
+            "Testador de Software",
+            "Programador Java"
+          ]
+        },
+        {
+          "nome": "Desenvolvimento Desktop Java",
+          "tecnologias": [
+            "Banco de dados",
+            "SQL",
+            "Java"
+          ],
+          "perfis": [
+            "Desenvolvedor de Software",
+            "Testador de Software",
+            "Programador Java"
+          ]
+        },
+        {
+          "nome": "Desenvolvimento Python",
+          "tecnologias": [
+            "Banco de dados",
+            "SQL",
+            "HTML 5",
+            "CSS 3",
+            "Python",
+            "Django"
+          ],
+          "perfis": [
+            "Desenvolvedor Back-end",
+            "Desenvolvedor Front-end",
+            "Programador Python"
+          ]
+        }
+      ]
+    }
+  },
+  "mercado_ti": {
+    "projecoes_2025": {
+      "crescimento_brasil": "9.5%",
+      "crescimento_global": "8.9%",
+      "posicao_mundial": "10º lugar em investimentos em TI",
+      "lideranca_latam": "34,7% dos investimentos na América Latina",
+      "investimentos_2024": "US$ 58,6 bilhões (crescimento de 13,9%)"
+    },
+    "empregos": {
+      "vagas_previstas_2025": "797 mil vagas até 2025",
+      "media_anual": "150 mil empregos por ano",
+      "deficit_profissionais": "530 mil profissionais em déficit",
+      "formados_anualmente": "53 mil profissionais",
+      "demanda_anual": "159 mil profissionais",
+      "crescimento_10_anos": "95% (2012-2022)",
+      "remuneracao": "2,9 vezes maior que outros setores"
+    },
+    "areas_em_alta": [
+      {
+        "nome": "Segurança da Informação",
+        "salario": "R$ 6.000 a R$ 23.000",
+        "demanda": "Mais demandada no 1º semestre de 2025"
+      },
+      {
+        "nome": "Inteligência Artificial e Machine Learning",
+        "utilizacao": "90% das grandes empresas brasileiras já utilizam IA"
+      },
+      {
+        "nome": "Ciência de Dados",
+        "salario_inicial": "R$ 4.000 a R$ 5.000",
+        "salario_intermediario": "R$ 9.000",
+        "volume_dados": "463 exabytes previstos para 2025"
+      },
+      {
+        "nome": "Desenvolvimento de Software",
+        "areas": [
+          "Front-end",
+          "Back-end",
+          "Mobile",
+          "Jogos"
+        ]
+      },
+      {
+        "nome": "Cloud Computing",
+        "infraestrutura": "28% dos provedores ajustando estruturas para IA"
+      },
+      {
+        "nome": "Análise de Dados e Business Intelligence",
+        "crescimento": "Área em constante expansão"
+      }
+    ]
+  },
+  "carreira_ti": {
+    "tematicas_palestra": [
+      "Quem sou eu na TI?",
+      "Posicionamento Profissional na Tecnologia",
+      "Múltiplos caminhos na TI",
+      "Planejamento de Carreira em TI"
+    ],
+    "autoconhecimento": {
+      "definicao": "Processo de conhecer a si mesmo, entendendo qualidades, defeitos, valores, emoções, desejos e limitações",
+      "importancia_ti": [
+        "Identificar interesses, paixões e valores fundamentais",
+        "Escolher o nicho certo para especialização",
+        "Conhecer objetivos e ambições",
+        "Identificar pontos fortes e áreas de melhoria",
+        "Desenvolver inteligência emocional",
+        "Melhor tomada de decisões"
+      ],
+      "beneficios": [
+        "Clareza sobre objetivos profissionais",
+        "Assertividade na tomada de decisões",
+        "Aproveitamento das habilidades naturais",
+        "Identificação de lacunas para desenvolvimento",
+        "Maior controle emocional",
+        "Melhor adaptação às mudanças do mercado"
+      ]
+    },
+    "posicionamento_profissional": {
+      "elementos_chave": [
+        "Conhecer as necessidades do negócio",
+        "Alinhar atividades de TI com objetivos da empresa",
+        "Demonstrar valor e impacto do trabalho",
+        "Manter-se atualizado com tecnologias",
+        "Desenvolver habilidades interpessoais",
+        "Construir rede de contatos (networking)",
+        "Postura ética e profissional"
+      ],
+      "habilidades_essenciais": [
+        "Comunicação eficaz",
+        "Trabalho em equipe",
+        "Adaptabilidade",
+        "Criatividade",
+        "Gestão de tempo",
+        "Empatia",
+        "Liderança",
+        "Resiliência",
+        "Pensamento crítico",
+        "Capacidade de negociação"
+      ]
+    },
+    "planejamento_carreira": {
+      "etapas": [
+        {
+          "nome": "Autoavaliação",
+          "descricao": "Identificar habilidades, interesses e objetivos profissionais"
+        },
+        {
+          "nome": "Definição de Metas",
+          "descricao": "Estabelecer objetivos claros e realistas considerando o mercado"
+        },
+        {
+          "nome": "Cronograma",
+          "descricao": "Dividir metas maiores em etapas menores com prazos alcançáveis"
+        },
+        {
+          "nome": "Desenvolvimento de Competências",
+          "descricao": "Participar em cursos, treinamentos e certificações"
+        },
+        {
+          "nome": "Networking",
+          "descricao": "Construir rede de contatos sólida no mercado de TI"
+        },
+        {
+          "nome": "Avaliação e Revisão",
+          "descricao": "Analisar progresso e fazer ajustes necessários"
+        }
+      ],
+      "tipos_planos": [
+        {
+          "nome": "Plano em Y",
+          "descricao": "Duas vias de progressão: técnica (especialista) ou gerencial (liderança)"
+        },
+        {
+          "nome": "Plano em W",
+          "descricao": "Múltiplas especializações com transições entre áreas"
+        },
+        {
+          "nome": "Plano em Rede",
+          "descricao": "Desenvolvimento horizontal com colaborações interdisciplinares"
+        }
+      ]
+    }
+  },
+  "estatisticas_importantes": {
+    "apenas_15_porcento_autoconhecimento": "Apenas 15% das pessoas têm autoconhecimento segundo pesquisa com 5 mil participantes",
+    "crescimento_vagas_tecnologia": "Vagas em tecnologia cresceram até 740% em 10 anos (2012-2022)",
+    "brasil_top10_mundial": "Brasil mantém 10ª posição no ranking mundial de investimentos em TI",
+    "ia_empresas": "90% das grandes empresas brasileiras já utilizam IA",
+    "trabalho_remoto": "Brasil é 5º lugar em contratações remotas internacionais"
+  }
+}
